@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/virtual-ujed",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a virtual-ujed",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/virtual-ujed.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://mejorhistoria.com/virtual-ujed/"
+    },
+    "homepage": "https://mejorhistoria.com/virtual-ujed/"
+}
